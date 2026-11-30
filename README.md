@@ -32,4 +32,4 @@
 
 ### Области
 
-`Machine Learning` · `Deep Learning` · `NLP` · `Computer Vision` · `Optimization`
+`Machine Learning` · `Deep Learning` · `NLP` · `Machine Translation` · `Optimization`
