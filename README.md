@@ -30,6 +30,10 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge\&logo=jupyter\&logoColor=white)
 
+### Research & Publications
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=gIvWmoUAAAAJ)
+
 ### Области
 
 `Machine Learning` · `Deep Learning` · `NLP` · `Machine Translation` · `Optimization`
